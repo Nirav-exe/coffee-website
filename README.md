@@ -6,6 +6,35 @@ Visitors land on a public home page with **Login** and **Register**. After they 
 
 ![Kuppa home page](docs/screenshots/home.jpg)
 
+I built this project mainly to **learn Supabase**: how a real backend handles sign-up, email confirmation and login, without writing a server of my own.
+
+## What is Supabase?
+
+<a href="https://supabase.com"><img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase"></a>
+
+[Supabase](https://supabase.com) is an open-source backend platform, often described as an alternative to Firebase. Instead of building and hosting your own server, you get a ready-made backend in the cloud:
+
+- **Postgres database**: a full SQL database for your app's data
+- **Auth**: sign-up, login, email confirmation, password resets and social logins
+- **Row Level Security (RLS)**: rules in the database that decide which rows each user can read or change
+- **Storage, Realtime and Edge Functions**: file uploads, live updates and server-side code when you need them
+
+You talk to it straight from the browser with the `supabase-js` library and a public (publishable) key. RLS keeps that safe, because the key can only do what your rules allow.
+
+### What this project uses
+
+Kuppa uses **Supabase Auth** only:
+
+| Step | supabase-js call |
+| --- | --- |
+| Register | `auth.signUp()` sends the confirmation email |
+| Confirm | The link in the email confirms the account and returns to the site |
+| Log in | `auth.signInWithPassword()` |
+| Check access to the guide | `auth.getSession()` |
+| Log out | `auth.signOut()` |
+
+New users show up in the Supabase dashboard under **Authentication > Users**.
+
 ## Features
 
 - **Email sign-up and login** with Supabase Auth, including email confirmation
