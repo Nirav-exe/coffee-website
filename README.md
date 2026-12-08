@@ -57,7 +57,6 @@ New users show up in the Supabase dashboard under **Authentication > Users**.
 | Front end | HTML5, CSS3 (custom properties, grid, flexbox), vanilla JavaScript |
 | Auth | [Supabase Auth](https://supabase.com/docs/guides/auth) with email and password |
 | Supabase client | [`supabase-js` v2](https://supabase.com/docs/reference/javascript), loaded from the jsDelivr CDN |
-| Graphics | Hand-made SVGs |
 | Local server | VS Code Live Server |
 
 ## How it works
