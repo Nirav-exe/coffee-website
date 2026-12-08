@@ -36,34 +36,17 @@ coffee-website/
 2. Copy `js/config.example.js` to `js/config.js` if it isn't there yet.
 3. Paste your **Project URL** and your **anon** or **publishable** key into `js/config.js`. Never use the `service_role` or secret key here.
 4. In **Authentication**, keep the **Email** provider on with **Confirm email** turned on.
-5. Switch the confirmation email to a code: go to **Authentication > Emails**, open the **Confirm signup** template, and replace `{{ .ConfirmationURL }}` with `{{ .Token }}`. For example:
-
-   ```html
-   <h2>Confirm your Kuppa account</h2>
-   <p>Your confirmation code is:</p>
-   <h1>{{ .Token }}</h1>
-   ```
-
-   No redirect URLs are needed, because nobody leaves the site to confirm.
-
-## How sign-up works
-
-1. The person registers with their name, email and password.
-2. Supabase emails them a confirmation code.
-3. They type the code on the same page. That confirms the account and logs them in.
-4. If they try to log in before confirming, the site sends a fresh code and asks for it.
+5. In **Authentication > URL Configuration**, set **Site URL** to where the site runs (for example `http://localhost:5500`) and add `http://localhost:5500/auth.html` to **Redirect URLs**, so the confirmation link brings people back to the login page.
 
 ## Run it locally
 
-Open the folder in VS Code and start the **Live Server** extension (right-click `index.html` > **Open with Live Server**). Supabase needs the site served over `http://`, not opened as a file.
-
-No VS Code? From this folder run:
+Supabase auth needs the site served over `http://`, not opened as a file. From this folder:
 
 ```bash
 python3 -m http.server 5500
 ```
 
-Then open http://localhost:5500.
+Then open http://localhost:5500. The VS Code **Live Server** extension works too.
 
 ## A note on "members only"
 
