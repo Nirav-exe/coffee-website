@@ -36,11 +36,11 @@ coffee-website/
 2. Copy `js/config.example.js` to `js/config.js` if it isn't there yet.
 3. Paste your **Project URL** and your **anon** or **publishable** key into `js/config.js`. Never use the `service_role` or secret key here.
 4. In **Authentication**, keep the **Email** provider on with **Confirm email** turned on.
-5. In **Authentication > URL Configuration**, set **Site URL** to `http://127.0.0.1:5500`, and add `http://127.0.0.1:5500/**` and `http://localhost:5500/**` to **Redirect URLs**. That lets the confirmation link bring people back to the site.
+5. Nothing else to set up: Live Server runs on `http://localhost:3000` (see `.vscode/settings.json`), which matches Supabase's default **Site URL**, so the confirmation link brings people back to the site.
 
 ## Run it locally
 
-Open the folder in VS Code and start the **Live Server** extension (right-click `index.html` > **Open with Live Server**). Supabase needs the site served over `http://`, not opened as a file.
+Open the folder in VS Code and start the **Live Server** extension (right-click `index.html` > **Open with Live Server**). It opens at http://localhost:3000. Supabase needs the site served over `http://`, not opened as a file.
 
 ## A note on "members only"
 
