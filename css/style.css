@@ -235,7 +235,9 @@ footer .wrap { display: flex; justify-content: space-between; align-items: cente
   box-shadow: 3px 4px 0 var(--shadow);
   transition: transform .12s ease, box-shadow .12s ease, background .12s ease;
 }
-.social svg { width: 20px; height: 20px; }
+.social { width: 46px; height: 46px; padding: 0; justify-content: center; }
+.social span { display: none; }
+.social svg { width: 22px; height: 22px; }
 .social:hover { transform: translate(-1px, -2px); box-shadow: 4px 6px 0 var(--shadow); }
 .social[aria-label="GitHub"]:hover { background: var(--mist); }
 .social[aria-label="Instagram"]:hover { background: #FFE3DC; }
