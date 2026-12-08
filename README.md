@@ -4,8 +4,6 @@ A cozy, members-only coffee guide built with **plain HTML, CSS and JavaScript**,
 
 Visitors land on a public home page with **Login** and **Register**. After they register, Supabase emails them a confirmation link. Once they confirm and log in, they can open the full guide to coffees, coffee beans and the best coffee machines.
 
-![Kuppa home page](docs/screenshots/home.jpg)
-
 I built this project mainly to **learn Supabase**: how a real backend handles sign-up, email confirmation and login, without writing a server of my own.
 
 ## What is Supabase?
