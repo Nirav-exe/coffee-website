@@ -225,3 +225,19 @@ footer .wrap { display: flex; justify-content: space-between; align-items: cente
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+
+/* ---------- footer socials ---------- */
+.socials { display: flex; gap: 10px; flex-wrap: wrap; }
+.social {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 8px 14px; border: var(--border); border-radius: 14px;
+  background: var(--paper); color: var(--ink); text-decoration: none; font-weight: 800; font-size: .92rem;
+  box-shadow: 3px 4px 0 var(--shadow);
+  transition: transform .12s ease, box-shadow .12s ease, background .12s ease;
+}
+.social svg { width: 20px; height: 20px; }
+.social:hover { transform: translate(-1px, -2px); box-shadow: 4px 6px 0 var(--shadow); }
+.social[aria-label="GitHub"]:hover { background: var(--mist); }
+.social[aria-label="Instagram"]:hover { background: #FFE3DC; }
+.social[aria-label="Email"]:hover { background: #FFF1CC; }
+.social:focus-visible { outline: 3px dashed var(--blue-2); outline-offset: 3px; }
