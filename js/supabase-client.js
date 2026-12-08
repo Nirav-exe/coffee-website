@@ -38,11 +38,6 @@
       return client.auth.getSession().then(function (res) {
         return (res && res.data && res.data.session) || null;
       }).catch(function () { return null; });
-    },
-
-    // The page Supabase sends people to after they click the link in the confirmation email.
-    confirmRedirectUrl: function () {
-      return new URL('auth.html?mode=login&confirmed=1', window.location.href).href;
     }
   };
 })();

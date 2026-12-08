@@ -52,6 +52,23 @@
 
         <button class="btn btn-primary btn-lg" type="submit" id="submit">Login</button>
       </form>
+
+      <form class="auth-form" id="verify-form" hidden novalidate>
+        <div class="msg" id="verify-msg" role="status" aria-live="polite"></div>
+
+        <label>
+          Confirmation code
+          <input type="text" id="code" class="code-input" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]*" maxlength="10" placeholder="123456" required>
+          <span class="hint">We sent it to <b id="verify-email"></b>. Check spam if you can't find it.</span>
+        </label>
+
+        <button class="btn btn-primary btn-lg" type="submit" id="verify-submit">Confirm and continue</button>
+
+        <div class="verify-links">
+          <button type="button" class="link-btn" id="resend">Resend code</button>
+          <button type="button" class="link-btn" id="change-email">Use a different email</button>
+        </div>
+      </form>
     </div>
   </main>
 

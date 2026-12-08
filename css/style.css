@@ -243,3 +243,10 @@ footer .wrap { display: flex; justify-content: space-between; align-items: cente
 .social[aria-label="Instagram"]:hover { background: #FFE3DC; }
 .social[aria-label="Email"]:hover { background: #FFF1CC; }
 .social:focus-visible { outline: 3px dashed var(--blue-2); outline-offset: 3px; }
+
+/* ---------- confirmation code step ---------- */
+.code-input { font-size: 1.6rem; font-weight: 800; letter-spacing: .4em; text-align: center; padding: 14px; }
+.code-input::placeholder { letter-spacing: .4em; opacity: .35; }
+.verify-links { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.link-btn { font: inherit; font-weight: 800; font-size: .92rem; color: var(--blue-2); background: none; border: 0; padding: 4px 0; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
+.link-btn[disabled] { color: var(--muted); cursor: default; text-decoration: none; }
