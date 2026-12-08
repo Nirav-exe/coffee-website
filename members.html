@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kuppa · The coffee guide</title>
+  <link rel="icon" href="assets/svg/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="setup-banner" id="setup-banner" hidden>
+    Supabase isn't connected yet. Add your project URL and key in <code>js/config.js</code>.
+  </div>
+
+  <header class="nav">
+    <div class="wrap">
+      <a class="brand" href="index.html"><img src="assets/svg/logo.svg" alt="">Kuppa</a>
+      <nav class="nav-actions" id="member-nav" hidden>
+        <span class="hello" id="hello"></span>
+        <button class="btn" type="button" id="logout">Log out</button>
+      </nav>
+    </div>
+  </header>
+
+  <div class="loading" id="loading">
+    <img class="cup-spin" src="assets/svg/logo.svg" alt="">
+    Brewing your guide…
+  </div>
+
+  <main id="guide" hidden>
+    <section class="block">
+      <div class="wrap">
+        <span class="eyebrow">☕ Members' guide</span>
+        <h1 style="font-size:clamp(2rem,4.6vw,3.2rem);letter-spacing:-.035em;margin:16px 0 8px">Pour yourself something nice.</h1>
+        <p style="color:var(--muted);font-size:1.1rem;margin:0 0 22px;max-width:620px">Here's everything in the guide: the drinks, the beans behind them and the machines that brew them best.</p>
+        <nav class="tabs">
+          <a class="btn active" href="#coffees">☕ Coffees</a>
+          <a class="btn" href="#beans">🫘 Beans</a>
+          <a class="btn" href="#machines">⚙️ Machines</a>
+        </nav>
+      </div>
+    </section>
+
+    <section class="block" id="coffees" style="padding-top:0">
+      <div class="wrap">
+        <div class="section-head">
+          <div><div class="stripes" aria-hidden="true"><span></span><span></span><span></span></div><h2>Coffees</h2></div>
+          <p>What's in the cup, how strong it is and when it hits the spot.</p>
+        </div>
+        <div class="grid" id="grid-coffees"></div>
+      </div>
+    </section>
+
+    <section class="block" id="beans">
+      <div class="wrap">
+        <div class="section-head">
+          <div><div class="stripes" aria-hidden="true"><span></span><span></span><span></span></div><h2>Coffee beans</h2></div>
+          <p>The four main coffee species, from the everyday hero to the rare and wild.</p>
+        </div>
+        <div class="grid" id="grid-beans"></div>
+      </div>
+    </section>
+
+    <section class="block" id="machines">
+      <div class="wrap">
+        <div class="section-head">
+          <div><div class="stripes" aria-hidden="true"><span></span><span></span><span></span></div><h2>Best coffee machines</h2></div>
+          <p>Each brewing style, with one well-loved pick to start with.</p>
+        </div>
+        <div class="grid" id="grid-machines"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>☕ Kuppa, brewed with HTML, CSS and JavaScript</span>
+      <div class="stripes" aria-hidden="true"><span></span><span></span><span></span></div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/config.js"></script>
+  <script src="js/supabase-client.js"></script>
+  <script src="js/members.js"></script>
+</body>
+</html>

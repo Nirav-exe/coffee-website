@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+<g transform="translate(76 104) rotate(-14) scale(.82 .72)"><ellipse rx="32" ry="46" fill="#4E2E1A" stroke="#151A3D" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="-12" cy="-18" rx="6" ry="12" fill="#fff" opacity=".25"/><path d="M0 -32V32" fill="none" stroke="#151A3D" stroke-width="5" stroke-linecap="round"/></g>
+<g transform="translate(126 98) rotate(18) scale(.82 .72)"><ellipse rx="32" ry="46" fill="#5A3620" stroke="#151A3D" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="-12" cy="-18" rx="6" ry="12" fill="#fff" opacity=".25"/><path d="M0 -32V32" fill="none" stroke="#151A3D" stroke-width="5" stroke-linecap="round"/></g>
+<g transform="translate(102 140) rotate(80) scale(.7 .62)"><ellipse rx="32" ry="46" fill="#46291A" stroke="#151A3D" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="-12" cy="-18" rx="6" ry="12" fill="#fff" opacity=".25"/><path d="M0 -32V32" fill="none" stroke="#151A3D" stroke-width="5" stroke-linecap="round"/></g>
+<ellipse cx="100" cy="176" rx="60" ry="7" fill="#151A3D" opacity=".12"/></svg>

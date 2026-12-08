@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kuppa · Cozy coffee guide</title>
+  <meta name="description" content="A cozy guide to coffees, coffee beans and the best coffee machines. Register to unlock it.">
+  <link rel="icon" href="assets/svg/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="setup-banner" id="setup-banner" hidden>
+    Supabase isn't connected yet. Add your project URL and key in <code>js/config.js</code>.
+  </div>
+
+  <header class="nav">
+    <div class="wrap">
+      <a class="brand" href="index.html"><img src="assets/svg/logo.svg" alt="">Kuppa</a>
+      <nav class="nav-actions" id="nav-guest">
+        <a class="btn" href="auth.html?mode=login">Login</a>
+        <a class="btn btn-primary" href="auth.html?mode=register">Register</a>
+      </nav>
+      <nav class="nav-actions" id="nav-member" hidden>
+        <a class="btn btn-primary" href="members.html">Open the guide</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <div>
+          <span class="eyebrow">☕ The cozy coffee guide</span>
+          <h1>Slow sips, good beans, <em>comfy brews.</em></h1>
+          <p class="lead">Kuppa is a friendly guide to the drinks you love, the beans behind them and the machines that brew them best. Make a free account to open the full guide.</p>
+          <div class="hero-cta">
+            <a class="btn btn-primary btn-lg" href="auth.html?mode=register">Register, it's free</a>
+            <a class="btn btn-lg" href="auth.html?mode=login">I have an account</a>
+          </div>
+          <div class="stripes" aria-hidden="true"><span></span><span></span><span></span></div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="bubble b1"><img src="assets/svg/drinks/cappuccino.svg" alt=""></div>
+          <div class="bubble b2"><img src="assets/svg/beans/arabica.svg" alt=""></div>
+          <div class="bubble b3"><img src="assets/svg/machines/espresso-machine.svg" alt=""></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <div class="stripes" aria-hidden="true"><span></span><span></span><span></span></div>
+            <h2>What's inside</h2>
+          </div>
+          <p>Three warm little shelves of coffee knowledge, written to be read with a mug in hand.</p>
+        </div>
+        <div class="features">
+          <article class="feature">
+            <div class="icon"><img src="assets/svg/drinks/latte.svg" alt=""></div>
+            <h3>Coffees</h3>
+            <p>Espresso, cappuccino, latte, mocha, cold brew and Americano: how each is made, how strong it is and when to order it.</p>
+          </article>
+          <article class="feature">
+            <div class="icon"><img src="assets/svg/beans/robusta.svg" alt=""></div>
+            <h3>Coffee beans</h3>
+            <p>Arabica, Robusta, Liberica and Excelsa: where they grow, what they taste like and how much caffeine they carry.</p>
+          </article>
+          <article class="feature">
+            <div class="icon"><img src="assets/svg/machines/moka-pot.svg" alt=""></div>
+            <h3>Coffee machines</h3>
+            <p>From espresso machines to moka pots and pour-over cones, with a well-loved pick for each one.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <div class="stripes" aria-hidden="true"><span></span><span></span><span></span></div>
+            <h2>A peek at the guide</h2>
+          </div>
+        </div>
+        <div class="locked">
+          <div class="grid" aria-hidden="true">
+            <div class="card"><div class="art"><img src="assets/svg/drinks/espresso.svg" alt=""></div><div class="body"><span class="tag">Coffee</span><h3>Espresso</h3><p>Small, bold and topped with golden crema.</p></div></div>
+            <div class="card beans"><div class="art"><img src="assets/svg/beans/liberica.svg" alt=""></div><div class="body"><span class="tag">Bean</span><h3>Liberica</h3><p>Big, smoky and a little floral.</p></div></div>
+            <div class="card machines"><div class="art"><img src="assets/svg/machines/french-press.svg" alt=""></div><div class="body"><span class="tag">Machine</span><h3>French press</h3><p>Full-bodied coffee with one gentle plunge.</p></div></div>
+          </div>
+          <div class="lock-card">
+            <div class="lock">🔒</div>
+            <h3>Members only</h3>
+            <p>Register, confirm your email, then log in to see every coffee, bean and machine.</p>
+            <div class="row">
+              <a class="btn btn-primary" href="auth.html?mode=register">Register</a>
+              <a class="btn" href="auth.html?mode=login">Login</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>☕ Kuppa, brewed with HTML, CSS and JavaScript</span>
+      <div class="stripes" aria-hidden="true"><span></span><span></span><span></span></div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/config.js"></script>
+  <script src="js/supabase-client.js"></script>
+  <script>
+    // Logged-in visitors get a shortcut to the guide instead of Login/Register.
+    Kuppa.getSession().then(function (session) {
+      if (session) {
+        document.getElementById('nav-guest').hidden = true;
+        document.getElementById('nav-member').hidden = false;
+      }
+    });
+  </script>
+</body>
+</html>
